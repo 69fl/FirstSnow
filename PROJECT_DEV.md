@@ -33,7 +33,10 @@
 
 ## 环境变量与密钥
 
-- 无外部云服务、无 API 密钥、无需联网
+- 软件运行时无外部云服务、无 API 密钥、无需联网
+- 本地发布配置（存放于根目录 `.env`，已加入 `.gitignore`，严禁提交）：
+  - `GITHUB_TOKEN`（GitHub 推送/发版用 Token）
+  - `GITHUB_REPO`（目标仓库，当前为 `69fl/FirstSnow`）
 
 ## 更新日志
 

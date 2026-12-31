@@ -2,3 +2,5 @@
 /dist-release/
 *.pdb
 *.log
+.env
+.env.local
