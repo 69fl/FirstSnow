@@ -4,6 +4,18 @@
 
 单文件双击即用，平时鼠标点击完全穿透，不影响正常办公与游戏。
 
+![初雪 FirstSnow 桌面效果预览](docs/screenshots/snow.png)
+
+## 实景预览
+
+| 初雪 | 花吹雪 | 梅雨 |
+| :---: | :---: | :---: |
+| ![初雪](docs/screenshots/snow.png) | ![花吹雪](docs/screenshots/sakura.png) | ![梅雨](docs/screenshots/rain.png) |
+| **花火大会** | **红叶** | **跨年** |
+| ![花火大会](docs/screenshots/fireworks.png) | ![红叶](docs/screenshots/autumn.png) | ![跨年](docs/screenshots/countdown.png) |
+| **新春** | **七夕** | **中秋** |
+| ![新春](docs/screenshots/lunarNewYear.png) | ![七夕](docs/screenshots/qixi.png) | ![中秋](docs/screenshots/midAutumn.png) |
+
 ## 九大四季与节日场景
 
 支持「跟随日历」自动换季，内置中国农历 1900–2100 查表算法：
